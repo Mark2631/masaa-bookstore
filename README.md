@@ -1,23 +1,25 @@
-# Masaa Bookshop
+# Masaa Bookshop storefront
 
-A responsive storefront MVP for Masaa Bookshop & Stationers.
+A responsive storefront MVP for Masaa Bookshop, built as a static frontend.
 
-## Included
-- Responsive bookstore storefront and product catalogue
-- Category filters, search and sorting
-- Shopping bag with quantity controls and automatic totals
-- Customer details and order-summary flow
-- Seasonal merchandising, featured collections and newsletter interaction
-- Single-file static implementation (index.html)
+## Storefront features
+- Responsive desktop, tablet and mobile layouts
+- Seeded catalogue of 28 book, textbook, revision, stationery and office products
+- Search, category filters, sorting and product detail modal
+- Shopping basket with quantity changes and automatic KSh totals
+- Customer details and copyable order summary
+- Editorial merchandising, school essentials section and seasonal campaign area
 
-## Editing the catalogue
-The starter catalogue is defined in the products array near the bottom of index.html. Replace the sample product titles, categories, images and KSh prices with Masaa's confirmed inventory and retail prices before accepting live customer orders.
+## Catalogue and image notes
+The catalogue is seeded to make the storefront browsable immediately. Some Kenyan school-title names and price points were cross-checked against publicly listed Kenyan retailer catalogues. General-reading and stationery entries are representative starter listings. Confirm each product's exact title, edition, availability and selling price with the shop before accepting real orders.
 
-## Brand assets
-The current mark is a custom typographic placeholder created for this storefront. Replace it with Masaa's approved logo and brand guidelines when supplied.
+Book cover images use the Open Library cover service where an ISBN is available. Lifestyle and stationery photography uses Unsplash image URLs. Replace or supplement these with Masaa's own product photography as it becomes available.
+
+## Brand identity
+The current wordmark is a temporary typographic treatment based on the requested Masaa name. Replace it with the shop's approved logo and official brand colours once supplied. Public records found during research use the spelling "Masa Bookshop" and place it on Nkubu Market Road; confirm the exact trading name and branch details with the proprietor.
 
 ## Deployment
-The current Vercel project is deployed from a static snapshot. GitHub-to-Vercel automatic deployment has not been connected yet; a GitHub login connection must be added in Vercel before enabling that integration.
+Production URL: https://masaa-bookstore.vercel.app. Vercel SSO deployment protection is disabled so the public link can be shared.
 
-## Important launch checks
-Confirm the official business name, branch/location, contact details, approved logo, inventory, prices, delivery/collection terms, returns policy and payment workflow with the shop before public launch. The current cart and order-summary interactions run in the browser; connect the approved order and payment workflow before processing real purchases.
+## Launch checklist
+Before taking real orders, confirm the official logo, exact business name, address, telephone/WhatsApp number, inventory, product prices, delivery and collection terms, returns policy, and preferred payment process. Basket and order-summary interactions currently run in the browser and do not transmit orders to the shop.
